@@ -1,15 +1,15 @@
 {
-    "version":  "1.4.5",
-    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.4.5/Velum-Setup-1.4.5.exe",
-    "notes":  "Velum 1.4.5\n\n• Listes de chaînes nettement plus rapides : une catégorie de plusieurs centaines de chaînes s\u0027ouvre presque instantanément.\n• Direct : quand le fournisseur refuse l\u0027accès, Velum cesse de réessayer et l\u0027indique clairement, dans le lecteur comme dans l\u0027aperçu. « Réessayer » relance dès que l\u0027accès revient.\n• Direct : reconnexion mieux maîtrisée quand une source est en difficulté, et un seul rechargement au réveil de l\u0027ordinateur.\n• Lecteur d\u0027écran : la compatibilité se règle dans Paramètres › Application (« Accessibilité »). Velum l\u0027active de lui-même s\u0027il détecte NVDA, le Narrateur ou JAWS.\n• Fenêtres de l\u0027application (fiche, mise à jour) entièrement utilisables au clavier.\n• Interface en anglais complétée ; corrections de fiabilité et de sécurité.\n",
-    "sha256":  "b004a0d061ea3a776fd94bec8d3b0a6cdb2c0bc2bbc87713d04396b7118a9a4c",
+    "version":  "1.5.0",
+    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.0/Velum-Setup-1.5.0.exe",
+    "notes":  "Velum 1.5.0\n\n• Recherche par programme immédiate : Velum garde désormais le guide des programmes de votre fournisseur, quand celui-ci en propose un complet. Les chaînes qui diffusent ce que vous cherchez s\u0027affichent tout de suite.\n• Nouvelle rubrique « À venir » dans la recherche : les diffusions des prochaines 24 heures, avec leur heure.\n• Programme en cours affiché plus vite dans les listes de chaînes, avec beaucoup moins de requêtes vers votre fournisseur.\n• Les catégories que votre fournisseur ajoute sont signalées par une pastille « Nouveau » pendant 7 jours, sur leur tuile et dans Paramètres › Catégories, et reçoivent leur propre code et leurs couleurs.\n• Les radios sont regroupées dans une seule tuile « Radios », rangées par pays.\n• Ma liste : un film regardé quitte la liste de lui-même, y compris s\u0027il a été vu sur un autre de vos appareils.\n• La liste des films se met de nouveau à jour quand votre fournisseur tarde à répondre.\n• La recherche ne se fige plus quand une chaîne tarde à répondre.\n",
+    "sha256":  "20cf54f2671e3da90ff95cf5640e1f3e73ce235efd099ce1a0cbd04809582448",
     "revoked":  [
 
                 ],
-    "sig":  "1shp7tGaDUhR_CWWYSGtAL2vbC3Br6eRLCmHsLjEeYDy26Hw5JyYY0l_aJLpMo7DCD7_ltd-jf9d6GcswU8CBw",
+    "sig":  "zqpuH2innNquO5KVpd1u0WA0JqQe4T-1K_WLPGY12E9liEkA_5CbU4CeUB7kaFFmdG_oTxUR5hsG2gmirNOjCQ",
     "app":  {
-                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.4.5/Velum-app-1.4.5.zip",
-                "sha256":  "a94e721d11a5aeab34674138ae8f64c0ade19d8f1d0b3d5f025aaf3ed21ab885"
+                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.0/Velum-app-1.5.0.zip",
+                "sha256":  "661062827baea5b340fc6bc3a28b65973d5e9c55d9545f90a2613ab602afe42f"
             },
-    "appSig":  "fpkIQ4GLx2HKS4YzUybBfF7T6WicoUa7RzRF-rPgiR2OpL7wVZN9UXPmm9XDHyGT-eo0CGANAuJ9-v94IDY7DA"
+    "appSig":  "EJOW72aiJ9R972hV0hKHkO8KY8eyMnrdEeU1_nGfOqrdPVvLhxJb54CJwbCXTP9PBeYszzUQCMALcipYcgQ-BA"
 }
