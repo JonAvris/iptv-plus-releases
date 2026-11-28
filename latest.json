@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.0",
-    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.0/Velum-Setup-1.5.0.exe",
-    "notes":  "Velum 1.5.0\n\n• Recherche par programme immédiate : Velum garde désormais le guide des programmes de votre fournisseur, quand celui-ci en propose un complet. Les chaînes qui diffusent ce que vous cherchez s\u0027affichent tout de suite.\n• Nouvelle rubrique « À venir » dans la recherche : les diffusions des prochaines 24 heures, avec leur heure.\n• Programme en cours affiché plus vite dans les listes de chaînes, avec beaucoup moins de requêtes vers votre fournisseur.\n• Les catégories que votre fournisseur ajoute sont signalées par une pastille « Nouveau » pendant 7 jours, sur leur tuile et dans Paramètres › Catégories, et reçoivent leur propre code et leurs couleurs.\n• Les radios sont regroupées dans une seule tuile « Radios », rangées par pays.\n• Ma liste : un film regardé quitte la liste de lui-même, y compris s\u0027il a été vu sur un autre de vos appareils.\n• La liste des films se met de nouveau à jour quand votre fournisseur tarde à répondre.\n• La recherche ne se fige plus quand une chaîne tarde à répondre.\n",
-    "sha256":  "20cf54f2671e3da90ff95cf5640e1f3e73ce235efd099ce1a0cbd04809582448",
+    "version":  "1.5.1",
+    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.1/Velum-Setup-1.5.1.exe",
+    "notes":  "Velum 1.5.1\n\n• Ma liste : lancer un épisode retire la série de « Ma liste » avec toutes ses versions (VF, VOSTFR…), comme un film quitte la liste avec toutes ses copies. Marquer une série comme vue fait de même.\n• Ma liste : un titre ajouté juste après l\u0027avoir retiré sur un autre appareil n\u0027est plus effacé par la synchronisation.\n• Guide des programmes : lecture plus robuste d\u0027un guide mal formé.\n",
+    "sha256":  "d33e9240fa28a3a47be765baa1d05c4a4805593a47fac3ec4365d151c52a3f4a",
     "revoked":  [
 
                 ],
-    "sig":  "zqpuH2innNquO5KVpd1u0WA0JqQe4T-1K_WLPGY12E9liEkA_5CbU4CeUB7kaFFmdG_oTxUR5hsG2gmirNOjCQ",
+    "sig":  "ETL0LhhL0_rYWypQ7qAFiJ6gagzu2zkWMXtu6onkVLif0UnRM2R6Oy4aUCOwT4Ygd0Y9DfYYsnuWgC8eEeIxAg",
     "app":  {
-                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.0/Velum-app-1.5.0.zip",
-                "sha256":  "661062827baea5b340fc6bc3a28b65973d5e9c55d9545f90a2613ab602afe42f"
+                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.1/Velum-app-1.5.1.zip",
+                "sha256":  "6f7767fa6747be7fc538f8261970b30e911e1c9331c5448a449409a007b387f0"
             },
-    "appSig":  "EJOW72aiJ9R972hV0hKHkO8KY8eyMnrdEeU1_nGfOqrdPVvLhxJb54CJwbCXTP9PBeYszzUQCMALcipYcgQ-BA"
+    "appSig":  "MdQ08CJO4zGFMgSLPPqFSX_YuzyA12FJn8LAXnD9FVQ1c3NmUzP391uvRDnln3HIGj0eiBxZJSxTz63u9QroAQ"
 }
