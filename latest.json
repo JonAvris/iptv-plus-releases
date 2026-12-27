@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.2",
-    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.2/Velum-Setup-1.5.2.exe",
-    "notes":  "Velum change de visage, et le direct ne saute plus.\n\n• De nouveaux écrans : accueil, TV, Sport, Films, Séries, fiches et Paramètres ont été entièrement redessinés.\n• Top 10 : de grandes affiches, qui s’ouvrent quand vous passez dessus.\n• Direct plus stable : quand votre fournisseur coupe le flux, l’image et le son reprennent exactement où ils en étaient.\n• Lecteur : le son, l’image et les épisodes sont à portée de main, sans quitter la vidéo.\n• Guide TV : une présentation plus claire, jour par jour, avec le replay.\n• Films et épisodes : après une coupure, la lecture reprend seule au bon endroit.\n• Taille d’affichage : de 100 à 150 %, elle agrandit maintenant les textes et les boutons partout.\n• Sécurité : vos identifiants sont chiffrés sur votre PC.\n",
-    "sha256":  "42eee373b4fe942c75f717f7518857a559f130757f0268b0be0302ca7efc7d19",
+    "version":  "1.5.3",
+    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.3/Velum-Setup-1.5.3.exe",
+    "notes":  "Une petite mise à jour de confort et de solidité.\n\n• Mises à jour plus sûres : si un antivirus retient un fichier, Velum se rouvre tout seul dans sa version actuelle et vous le dit.\n• Connexion : un lien « get.php » tapé à la main est lu quand vous avez fini de l’écrire, plus au milieu.\n• Abonnement suspendu : Velum le dit clairement, au lieu d’accuser vos identifiants.\n• Guide TV : une émission passée sans replay est indiquée comme telle.\n",
+    "sha256":  "b0b8e0579dafee2bf60d4cb6f959b2a6d882d3edc532ce3a266d411aa8b3347a",
     "revoked":  [
 
                 ],
-    "sig":  "hiAneqZ-Y5j32eBySxmuZSQftsUdmDd5wFiahFyQ4LkWfBZk8Wi3xcxA-ICRwRhFLoqzNyMFsLPbrIJSGl4gBw",
+    "sig":  "HoopyQAR4O0lRqDya4oRKwTHRV42Sn8o8J9GNCeNxxISlAe0Me8zsiB4B_iFzA9fEYrx0QeoJhet4rEwz7VkCA",
     "app":  {
-                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.2/Velum-app-1.5.2.zip",
-                "sha256":  "4f1bb7de882886b13252c48e29fc551f1a21efddbf30fb7df2599f6ffbbd8b41"
+                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.3/Velum-app-1.5.3.zip",
+                "sha256":  "614d3152cb856a7d89fb0fa8eea7ff78f083cb99d71cea9f5c7337f60126932d"
             },
-    "appSig":  "bsVu3G0MBHOCNUg8r_Oat8vRN8oZUFzgssfHAn77wuVCAEb4QsfbhbkZcaU6tKr7u4c6WQl3-3X0x8L07Ae8BA"
+    "appSig":  "q9t8wgHqvaULcABT9tsK8dguJuer3w9da1AKg382bcOaOySLtHO3T9WaOv9GwCqx-F-qH84JfapwSxH17fOJBQ"
 }
