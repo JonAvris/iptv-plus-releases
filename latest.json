@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.3",
-    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.3/Velum-Setup-1.5.3.exe",
-    "notes":  "Une petite mise à jour de confort et de solidité.\n\n• Mises à jour plus sûres : si un antivirus retient un fichier, Velum se rouvre tout seul dans sa version actuelle et vous le dit.\n• Connexion : un lien « get.php » tapé à la main est lu quand vous avez fini de l’écrire, plus au milieu.\n• Abonnement suspendu : Velum le dit clairement, au lieu d’accuser vos identifiants.\n• Guide TV : une émission passée sans replay est indiquée comme telle.\n",
-    "sha256":  "b0b8e0579dafee2bf60d4cb6f959b2a6d882d3edc532ce3a266d411aa8b3347a",
+    "version":  "1.5.4",
+    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.4/Velum-Setup-1.5.4.exe",
+    "notes":  "Velum vous propose des titres, et range ce que vous avez vu.\n\n• Pour moi : dans Films, dans Séries et sur l’accueil, des titres de votre abonnement choisis d’après ce que vous regardez (Premium).\n• Déjà vu, Pas pour moi : deux gestes sur chaque carte, et la sélection s’ajuste.\n• Titres vus : une page plus claire, un onglet par année, mois par mois, avec l’avancement de vos séries (Premium).\n• Entre vos appareils : une série retirée de Reprendre ne revient plus toute seule.\n",
+    "sha256":  "64d1a7d35319fe30a21db82a1f35606aa4055e52d6df3605348972e5b0768d5b",
     "revoked":  [
 
                 ],
-    "sig":  "HoopyQAR4O0lRqDya4oRKwTHRV42Sn8o8J9GNCeNxxISlAe0Me8zsiB4B_iFzA9fEYrx0QeoJhet4rEwz7VkCA",
+    "sig":  "cg0ZmKjw-H4azr-aho_KmT2QoPE9TFhW2UNoljQdXuXAMN7tJquJg_MmbZv2UpYMpnreWjValOD-wYDfqGrQBw",
     "app":  {
-                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.3/Velum-app-1.5.3.zip",
-                "sha256":  "614d3152cb856a7d89fb0fa8eea7ff78f083cb99d71cea9f5c7337f60126932d"
+                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.4/Velum-app-1.5.4.zip",
+                "sha256":  "e84b6356148e8471238aef996a7e3701624c907322986e69d775003561a33ae3"
             },
-    "appSig":  "q9t8wgHqvaULcABT9tsK8dguJuer3w9da1AKg382bcOaOySLtHO3T9WaOv9GwCqx-F-qH84JfapwSxH17fOJBQ"
+    "appSig":  "mEcriKd3UiBEg40EJQYIQpsWgB6fpoZoVe_P4GHFf7ErsZqwJm2UInzJNj1m9LXu63quJo2alstXjavy9CZ1CQ"
 }
