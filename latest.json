@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.4",
-    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.4/Velum-Setup-1.5.4.exe",
-    "notes":  "Velum vous propose des titres, et range ce que vous avez vu.\n\n• Pour moi : dans Films, dans Séries et sur l’accueil, des titres de votre abonnement choisis d’après ce que vous regardez (Premium).\n• Déjà vu, Pas pour moi : deux gestes sur chaque carte, et la sélection s’ajuste.\n• Titres vus : une page plus claire, un onglet par année, mois par mois, avec l’avancement de vos séries (Premium).\n• Entre vos appareils : une série retirée de Reprendre ne revient plus toute seule.\n",
-    "sha256":  "64d1a7d35319fe30a21db82a1f35606aa4055e52d6df3605348972e5b0768d5b",
+    "version":  "1.5.5",
+    "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.5/Velum-Setup-1.5.5.exe",
+    "notes":  "Vos titres déjà vus, rangés au bon endroit.\n\n• « Déjà vu » dans « Pour moi » : le titre arrive dans vos titres vus à la date du jour, et non plus dans « Sans date ».\n• Séries : l’œil de la fiche s’allume aussi quand vous avez répondu « Déjà vu ». Un clic dessus l’annule.\n• « Déjà vu » et « Pas pour moi » vous suivent d’un appareil à l’autre, avec le même abonnement.\n",
+    "sha256":  "0cfd1c480770ad22986bcffb59f6c95825a3a81af4e5c261bf03e283e63baa32",
     "revoked":  [
 
                 ],
-    "sig":  "cg0ZmKjw-H4azr-aho_KmT2QoPE9TFhW2UNoljQdXuXAMN7tJquJg_MmbZv2UpYMpnreWjValOD-wYDfqGrQBw",
+    "sig":  "EjtRzBBakLACan5SiAge1wrfPdu6TMg8tjjUtWD3Nwe5tSgoEAwSmZbcVtkbfvwmK3c_1BsOd8O04_NCJTiBBA",
     "app":  {
-                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.4/Velum-app-1.5.4.zip",
-                "sha256":  "e84b6356148e8471238aef996a7e3701624c907322986e69d775003561a33ae3"
+                "url":  "https://github.com/JonAvris/iptv-plus-releases/releases/download/v1.5.5/Velum-app-1.5.5.zip",
+                "sha256":  "f060ab4515deda4a3f55bc4d2c7d5b100a326d3dd6bacde735bb00d7d3ff3660"
             },
-    "appSig":  "mEcriKd3UiBEg40EJQYIQpsWgB6fpoZoVe_P4GHFf7ErsZqwJm2UInzJNj1m9LXu63quJo2alstXjavy9CZ1CQ"
+    "appSig":  "xgaZyZ6bIfKo-l5Z-74sEMMEJPRa_Km3GavLuu8cCEtwGFtThXIOtT6jp8CvxQ4SSyxvTbjbBZTDnYG8Zow_Ag"
 }
